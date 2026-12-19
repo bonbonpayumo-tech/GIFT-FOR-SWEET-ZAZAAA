@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Zazaa ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glow, Light Trails & Clouds -->
+    <div class="bg-effects" aria-hidden="true">
+        <div class="light-trail trail-1"></div>
+        <div class="light-trail trail-2"></div>
+        <div class="floating-hearts">
+            <span class="heart big b1">💜</span>
+            <span class="heart big b2">♡</span>
+            <span class="heart big b3">💙</span>
+            <span class="heart big b4">💜</span>
+
+            <span class="heart med m1">💙</span>
+            <span class="heart med m2">💜</span>
+            <span class="heart med m3">♡</span>
+            <span class="heart med m4">💙</span>
+            <span class="heart med m5">♡</span>
+            <span class="heart med m6">💜</span>
+
+            <span class="heart small s1">♡</span>
+            <span class="heart small s2">💜</span>
+            <span class="heart small s3">💙</span>
+            <span class="heart small s4">♡</span>
+            <span class="heart small s5">💜</span>
+            <span class="heart small s6">💙</span>
+            <span class="heart small s7">♡</span>
+            <span class="heart small s8">💜</span>
+        </div>
+        <div class="clouds"></div>
+    </div>
+
+    <div class="snow-container" aria-hidden="true"></div>
+
+    <div class="wrapper">
+        <!-- Glowing Gift Box on Top -->
+        <div class="gift-box-container" id="gift-box">
+            <div class="gift-glow"></div>
+            <div class="gift-lid">
+                <div class="bow-left"></div>
+                <div class="bow-right"></div>
+                <div class="ribbon-h"></div>
+            </div>
+            <div class="gift-body">
+                <div class="ribbon-v"></div>
+            </div>
+        </div>
+
+        <!-- Glowing Glass Card -->
+        <div class="card">
+            <div id="intro-section">
+                <h1>🎄 May regalo ako sa'yo, <span class="highlight">Zazaa...</span> <span class="outline-heart">♡</span></h1>
+                <p class="subtitle">Click the button below to open it</p>
+                
+                <div class="divider">
+                    <span></span><span class="mini-heart">♥</span><span></span>
+                </div>
+
+                <button id="open-btn" type="button">
+                    <span class="btn-icon">🎁</span> Open Surprise <span class="arrow">&gt;</span>
+                </button>
+
+                <div class="music-box">
+                    <button id="music-btn" class="music-btn" type="button" aria-label="Play or pause music">
+                        🎵
+                    </button>
+                    <span id="music-status" class="music-title">
+                        Those Eyes (Tap to Play)
+                    </span>
+
+                    <button id="vinyl-btn" class="vinyl-trigger-btn" type="button">
+                        🎶 Zazaa Playlist
+                    </button>
+                </div>
+            </div>
+
+            <div id="message-section" class="hidden">
+                <h1>Merry Christmas, My Most Beautiful <span class="highlight">Zazaa!</span> 🎄❤️</h1>
+                <p class="love-note">Hiiiiiiiiiiii babyyyyy Zaiii, Zazaaa, Lovee, Mahal, Mommyyy I made this website dahil sobrang special kapo sa akin. Gusto ko lang po na malaman mo na pinag efforttan kopo talaga to at sinigurado ko magugustuhan mo ang bawat detail at design na nilagay ko dito. I reallyyyyyyy Loveeeee spending my time making things for youuu EHHEHEEHEH, kasi ikaw ang inspiration ko at deserve mo lahat ng effort na kaya kong ibigay.
+
+Sana dumating na yung araw na mag-meet na tayo nang personal. Kahit gaano pa katagal, handa akong maghintay para sa'yo kasi worth it kang mahalin and i working hard to prove na tama ang choice mo. I make you proud everyday. At sana wag ka na magalit sa akin haa ang bait bait ko kaya sayo ehh. Pero kahit may mga pagkakataon na hindi tayo nagkakaintindihan o may tampuhan, okay lang 'yun para sa akin kasi alam kong part talaga ng relasyon ang pag aayos ng problema at ang mas pagkakaintindihan natin sa isa't isa. Mahal na mahal kitaaaa I LOVEEEEEEEEEEEEE YOUUUUUUUUUUUUUUUUUUUUUUUU</p>
+
+                <div class="letter-actions">
+                    <button id="back-btn" class="back-btn" type="button">← Back</button>
+                    <button id="message-playlist-btn" class="vinyl-trigger-btn" type="button">🎶 Zazaa Playlist</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Playlist + Background Photo Modal -->
+    <div id="vinyl-modal" class="vinyl-modal hidden" role="dialog" aria-modal="true" aria-label="Zazaa Playlist Player">
+        <div class="mp-window">
+            <!-- Full Background Photo ni Zazaa -->
+            <div class="mp-bg-photo" style="background-image: url('zazaa.jpg');"></div>
+            <div class="mp-bg-dim"></div>
+
+            <!-- Top Bar -->
+            <div class="mp-topbar">
+                <div class="mp-top-left">
+                    <span class="mp-top-label">Playlist ♡</span>
+                    <span id="mp-top-song" class="mp-top-song">Those Eyes • New West • For Zazaa ♡</span>
+                </div>
+                <button id="close-vinyl-btn" class="mp-close-btn" type="button" aria-label="Close player">✕</button>
+            </div>
+
+            <!-- Main Body: Left Queue + Center Card -->
+            <div class="mp-body">
+                <!-- Left Queue (5 Songs) -->
+                <aside class="mp-queue">
+                    <div class="mp-queue-header">
+                        <span class="mp-queue-title">Playlists / Queue</span>
+                        <span class="mp-queue-sub">5 Songs • Zazaa</span>
+                    </div>
+
+                    <div class="mp-queue-pills">
+                        <span class="mp-pill active">Current queue</span>
+                        <span class="mp-pill">Christmas</span>
+                    </div>
+
+                    <div class="mp-queue-list">
+                        <div class="mp-queue-row active" data-index="0" data-src="song1.mp3" data-title="Those Eyes" data-artist="New West • For Zazaa ♡">
+                            <img src="zazaa.jpg" alt="Zazaa" class="mp-q-img">
+                            <div class="mp-q-text">
+                                <span class="mp-q-title">Those Eyes</span>
+                                <span class="mp-q-artist">New West • For Zazaa</span>
+                            </div>
+                        </div>
+
+                        <div class="mp-queue-row" data-index="1" data-src="song2.mp3" data-title="Paraluman" data-artist="Adie • For Zazaa ♡">
+                            <img src="zazaa.jpg" alt="Zazaa" class="mp-q-img">
+                            <div class="mp-q-text">
+                                <span class="mp-q-title">Paraluman</span>
+                                <span class="mp-q-artist">Adie • For Zazaa</span>
+                            </div>
+                        </div>
+
+                        <div class="mp-queue-row" data-index="2" data-src="song3.mp3" data-title="Tadhana" data-artist="Up Dharma Down • For Zazaa ♡">
+                            <img src="zazaa.jpg" alt="Zazaa" class="mp-q-img">
+                            <div class="mp-q-text">
+                                <span class="mp-q-title">Tadhana</span>
+                                <span class="mp-q-artist">Up Dharma Down • For Zazaa</span>
+                            </div>
+                        </div>
+
+                        <div class="mp-queue-row" data-index="3" data-src="song4.mp3" data-title="Treat You Better" data-artist="Shawn Mendes • For Zazaa ♡">
+                            <img src="zazaa.jpg" alt="Zazaa" class="mp-q-img">
+                            <div class="mp-q-text">
+                                <span class="mp-q-title">Treat You Better</span>
+                                <span class="mp-q-artist">Shawn Mendes • For Zazaa</span>
+                            </div>
+                        </div>
+
+                        <div class="mp-queue-row" data-index="4" data-src="song5.mp3" data-title="Beautiful" data-artist="Bazzi • For Zazaa ♡">
+                            <img src="zazaa.jpg" alt="Zazaa" class="mp-q-img">
+                            <div class="mp-q-text">
+                                <span class="mp-q-title">Beautiful</span>
+                                <span class="mp-q-artist">Bazzi • For Zazaa</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Right / Center Stage: Center Now Playing Card -->
+                <div class="mp-stage">
+                    <div class="mp-center-card">
+                        <img src="zazaa.jpg" alt="Zazaa" class="mp-center-thumb">
+                        <div class="mp-center-info">
+                            <span id="mp-track-num" class="mp-tag">#01 • Merry Christmas, Zazaa</span>
+                            <h3 id="mp-center-title">Those Eyes</h3>
+                            <p id="mp-center-artist">New West • For Zazaa ♡</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Player Bar: Song + Play Buttons Only -->
+            <div class="mp-bottombar">
+                <div class="mp-mini-track">
+                    <img src="zazaa.jpg" alt="Zazaa" class="mp-mini-thumb">
+                    <div class="mp-mini-text">
+                        <span id="mp-bottom-title" class="mp-mini-title">Those Eyes</span>
+                        <span id="vinyl-state-tag" class="mp-mini-sub">Ready</span>
+                    </div>
+                </div>
+
+                <div class="mp-transport">
+                    <button id="mp-prev-btn" class="mp-ctrl" type="button" aria-label="Previous song">⏮</button>
+                    <button id="vinyl-play-btn" class="mp-ctrl mp-play-main" type="button" aria-label="Play or pause">▶</button>
+                    <button id="mp-next-btn" class="mp-ctrl" type="button" aria-label="Next song">⏭</button>
+                </div>
+
+                <div class="mp-right-spacer" aria-hidden="true"></div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="bg-music" src="song1.mp3" preload="metadata"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
